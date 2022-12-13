@@ -6,4 +6,4 @@ In iTerm2 terminal with Iosevka font:
 
 In iTerm2 terminal (symbols vertical gap: 75) using 2x4 mode with Braille pattern:
 
-<img width="846" alt="Screenshot 2022-12-12 at 00 18 58" src="https://user-images.githubusercontent.com/844117/207427795-2a119d3c-4e28-4d8f-ae40-7a8717037052.png">
+<img width="906" alt="TCG library example screenshot for Game of Life" src="https://user-images.githubusercontent.com/844117/207433839-7a15d70e-9258-4943-a9ef-34ea9c139ca5.png">
