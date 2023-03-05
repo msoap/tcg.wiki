@@ -9,6 +9,11 @@ In iTerm2 terminal (symbols vertical gap: 75) using 2x4 mode with Braille patter
 
 <img width="906" alt="TCG library example screenshot for Game of Life" src="https://user-images.githubusercontent.com/844117/207433839-7a15d70e-9258-4943-a9ef-34ea9c139ca5.png">
 
+MacOS default terminal:
+
+<img width="782" alt="image" src="https://user-images.githubusercontent.com/844117/222968943-0ac69c6f-9b9e-4870-a498-bd1f43106c76.png">
+
+
 Ubuntu terminal:
 
 <img width="666" alt="TCG library example screenshot for Game of Life on Ubuntu" src="https://user-images.githubusercontent.com/844117/222967348-d93fc273-958a-4fd2-950e-15dd4a44d57e.png">
