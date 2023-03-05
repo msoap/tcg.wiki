@@ -19,3 +19,7 @@ Ubuntu terminal:
 <img width="666" alt="TCG library example screenshot for Game of Life on Ubuntu" src="https://user-images.githubusercontent.com/844117/222967348-d93fc273-958a-4fd2-950e-15dd4a44d57e.png">
 
 <img width="666" alt="TCG library example screenshot for Game of Life on Ubuntu" src="https://user-images.githubusercontent.com/844117/222967488-3c07917e-f90f-4843-b987-fc97b3397a19.png">
+
+VSCode terminal (1x2 mode):
+
+<img width="937" alt="image" src="https://user-images.githubusercontent.com/844117/222969490-15b23311-9416-45a1-956c-2c909d6e2872.png">
