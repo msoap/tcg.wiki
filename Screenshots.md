@@ -13,6 +13,9 @@ MacOS default terminal (Menlo font, Character Spacing: 0.969, Line Spacing: 0.86
 
 <img width="782" alt="image" src="https://user-images.githubusercontent.com/844117/222968943-0ac69c6f-9b9e-4870-a498-bd1f43106c76.png">
 
+With predefined map:
+
+https://user-images.githubusercontent.com/844117/227737982-f57a6bd7-1a37-4914-8795-1ecfb78608e2.mov
 
 Ubuntu terminal:
 
@@ -23,8 +26,4 @@ Ubuntu terminal:
 VSCode terminal (1x2 mode):
 
 <img width="937" alt="image" src="https://user-images.githubusercontent.com/844117/222969490-15b23311-9416-45a1-956c-2c909d6e2872.png">
-
-With predefined map:
-
-https://user-images.githubusercontent.com/844117/227737982-f57a6bd7-1a37-4914-8795-1ecfb78608e2.mov
 
