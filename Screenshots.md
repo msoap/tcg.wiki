@@ -29,5 +29,5 @@ VSCode terminal (1x2 mode):
 
 Ghostty terminal with fractal demo:
 
-<img width="997" alt="Ghostty terminal with fractal demo" src="https://github.com/user-attachments/assets/36c21549-85b7-4179-a7ee-70e679eda637" />
-<img width="997" alt="Ghostty terminal with fractal demo" src="https://github.com/user-attachments/assets/a7c6703f-6021-4249-a13a-dc3fe11d557f" />
+![457678420-36c21549-85b7-4179-a7ee-70e679eda637](https://github.com/user-attachments/assets/d27c3b3b-edbc-4b89-9c5f-5c27356f8056)
+![457678513-a7c6703f-6021-4249-a13a-dc3fe11d557f](https://github.com/user-attachments/assets/74c34b2a-f646-4683-b018-68bd07c8bd7c)
