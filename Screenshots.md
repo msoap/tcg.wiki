@@ -31,3 +31,7 @@ Ghostty terminal with [fractal demo](https://github.com/msoap/tcg/tree/master/ex
 
 <img width="997" alt="Ghostty terminal with fractal demo" src="https://github.com/user-attachments/assets/d27c3b3b-edbc-4b89-9c5f-5c27356f8056" />
 <img width="997" alt="Ghostty terminal with fractal demo" src="https://github.com/user-attachments/assets/1a2bfe38-f607-481d-9eb4-89af073d415c" />
+
+[Tetris Game](https://github.com/msoap/tcg/tree/master/examples/tetris_game) in agterm:
+
+<img width="752" height="608" alt="image" src="https://github.com/user-attachments/assets/6571d00b-9a45-4ba9-a6b9-c747e761de9b" />
